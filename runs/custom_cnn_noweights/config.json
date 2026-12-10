@@ -1,0 +1,40 @@
+{
+  "model": "custom_cnn",
+  "data_dir": "data",
+  "out_dir": "runs/custom_cnn_noweights",
+  "epochs": 50,
+  "lr": 0.001,
+  "batch_size": 128,
+  "weight_decay": 0.0001,
+  "label_smoothing": 0.1,
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "patience": 10,
+  "val_frac": 0.1,
+  "seed": 42,
+  "num_workers": 4,
+  "no_pretrained": false,
+  "keep_test_dups": false,
+  "subset": 0,
+  "device": "mps",
+  "input": {
+    "img_size": 48,
+    "channels": 1,
+    "mean": [
+      0.5
+    ],
+    "std": [
+      0.25
+    ]
+  },
+  "n_train": 25212,
+  "n_val": 2794,
+  "n_test_dups_removed": 703
+}

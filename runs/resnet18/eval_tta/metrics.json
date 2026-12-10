@@ -1,0 +1,180 @@
+{
+  "model": "resnet18",
+  "split": "test",
+  "tta": true,
+  "n": 7178,
+  "accuracy": 0.6855670103092784,
+  "macro_f1": 0.6576256219582959,
+  "per_class": {
+    "angry": {
+      "precision": 0.6016260162601627,
+      "recall": 0.6179540709812108,
+      "f1-score": 0.6096807415036045,
+      "support": 958.0
+    },
+    "disgust": {
+      "precision": 0.584070796460177,
+      "recall": 0.5945945945945946,
+      "f1-score": 0.5892857142857143,
+      "support": 111.0
+    },
+    "fear": {
+      "precision": 0.5735805330243338,
+      "recall": 0.4833984375,
+      "f1-score": 0.5246422893481717,
+      "support": 1024.0
+    },
+    "happy": {
+      "precision": 0.8759124087591241,
+      "recall": 0.8793686583990981,
+      "f1-score": 0.8776371308016878,
+      "support": 1774.0
+    },
+    "neutral": {
+      "precision": 0.6157173756308579,
+      "recall": 0.6926196269261963,
+      "f1-score": 0.6519083969465649,
+      "support": 1233.0
+    },
+    "sad": {
+      "precision": 0.5827702702702703,
+      "recall": 0.5533279871692061,
+      "f1-score": 0.5676676264911559,
+      "support": 1247.0
+    },
+    "surprise": {
+      "precision": 0.766743648960739,
+      "recall": 0.7990373044524669,
+      "f1-score": 0.7825574543311726,
+      "support": 831.0
+    },
+    "accuracy": 0.6855670103092784,
+    "macro avg": {
+      "precision": 0.6572030070522379,
+      "recall": 0.6600429542889675,
+      "f1-score": 0.6576256219582959,
+      "support": 7178.0
+    },
+    "weighted avg": {
+      "precision": 0.6834024358325673,
+      "recall": 0.6855670103092784,
+      "f1-score": 0.6834266741710338,
+      "support": 7178.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      592,
+      23,
+      85,
+      33,
+      89,
+      116,
+      20
+    ],
+    [
+      23,
+      66,
+      6,
+      5,
+      2,
+      8,
+      1
+    ],
+    [
+      122,
+      9,
+      495,
+      29,
+      102,
+      177,
+      90
+    ],
+    [
+      26,
+      4,
+      24,
+      1560,
+      85,
+      25,
+      50
+    ],
+    [
+      71,
+      2,
+      62,
+      76,
+      854,
+      151,
+      17
+    ],
+    [
+      130,
+      5,
+      115,
+      49,
+      234,
+      690,
+      24
+    ],
+    [
+      20,
+      4,
+      76,
+      29,
+      21,
+      17,
+      664
+    ]
+  ],
+  "top_confusions": [
+    {
+      "true": "sad",
+      "pred": "neutral",
+      "count": 234,
+      "pct_of_true_class": 0.1877
+    },
+    {
+      "true": "fear",
+      "pred": "sad",
+      "count": 177,
+      "pct_of_true_class": 0.1729
+    },
+    {
+      "true": "neutral",
+      "pred": "sad",
+      "count": 151,
+      "pct_of_true_class": 0.1225
+    },
+    {
+      "true": "sad",
+      "pred": "angry",
+      "count": 130,
+      "pct_of_true_class": 0.1043
+    },
+    {
+      "true": "fear",
+      "pred": "angry",
+      "count": 122,
+      "pct_of_true_class": 0.1191
+    },
+    {
+      "true": "angry",
+      "pred": "sad",
+      "count": 116,
+      "pct_of_true_class": 0.1211
+    },
+    {
+      "true": "sad",
+      "pred": "fear",
+      "count": 115,
+      "pct_of_true_class": 0.0922
+    },
+    {
+      "true": "fear",
+      "pred": "neutral",
+      "count": 102,
+      "pct_of_true_class": 0.0996
+    }
+  ]
+}

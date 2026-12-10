@@ -1,0 +1,44 @@
+{
+  "model": "resnet18",
+  "data_dir": "data",
+  "out_dir": "runs/resnet18",
+  "epochs": 25,
+  "lr": 0.0003,
+  "batch_size": 128,
+  "weight_decay": 0.0001,
+  "label_smoothing": 0.1,
+  "class_weights": [
+    0.796769917011261,
+    2.4870221614837646,
+    0.7852599620819092,
+    0.5862422585487366,
+    0.7071594595909119,
+    0.7196184992790222,
+    0.9179277420043945
+  ],
+  "patience": 10,
+  "val_frac": 0.1,
+  "seed": 42,
+  "num_workers": 4,
+  "no_pretrained": false,
+  "keep_test_dups": false,
+  "subset": 0,
+  "device": "mps",
+  "input": {
+    "img_size": 96,
+    "channels": 3,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "n_train": 25212,
+  "n_val": 2794,
+  "n_test_dups_removed": 703
+}

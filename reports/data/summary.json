@@ -1,0 +1,47 @@
+{
+  "original_train": 28709,
+  "original_test": 7178,
+  "split_sizes": {
+    "train": 25212,
+    "val": 2794,
+    "test": 7178
+  },
+  "class_counts": {
+    "train": {
+      "angry": 3488,
+      "disgust": 358,
+      "fear": 3591,
+      "happy": 6443,
+      "neutral": 4428,
+      "sad": 4276,
+      "surprise": 2628
+    },
+    "val": {
+      "angry": 391,
+      "disgust": 31,
+      "fear": 397,
+      "happy": 714,
+      "neutral": 489,
+      "sad": 504,
+      "surprise": 268
+    },
+    "test": {
+      "angry": 958,
+      "disgust": 111,
+      "fear": 1024,
+      "happy": 1774,
+      "neutral": 1233,
+      "sad": 1247,
+      "surprise": 831
+    }
+  },
+  "imbalance_ratio_max_min_train": 18.0,
+  "train_duplicate_groups": 1035,
+  "train_images_in_duplicate_groups": 2271,
+  "train_duplicate_groups_with_conflicting_labels": 39,
+  "unique_images_shared_by_train_and_test": 531,
+  "train_images_removed_as_test_duplicates": 703,
+  "near_blank_images": 13,
+  "pixel_mean": 0.5077,
+  "pixel_std": 0.2551
+}
